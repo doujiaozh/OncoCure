@@ -1,0 +1,11 @@
+.venv312/
+__pycache__/
+*.pyc
+*.soft
+*.gz
+*.tar
+*.zip
+out/*.pdbqt
+data/
+out/
+work/

@@ -1,0 +1,12 @@
+rdkit==2026.9.2
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+torch==2.15.0
+meeko==0.8.0
+gemmi==0.7.5
+admet-ai==2.0.1
+requests==2.34.2
+biopython==1.88
+openbabel-wheel==3.1.1.23
